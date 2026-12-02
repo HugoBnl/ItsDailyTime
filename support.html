@@ -1,8 +1,113 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head><meta charset="utf-8"><title>its daily time - Support</title></head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>its daily time – Support</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wght@700;800&family=Hanken+Grotesk:wght@400;600&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #000;
+      --paper: #fff;
+      --shadow: 7px 7px 0 -1px var(--ink);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 32px 20px 64px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Hanken Grotesk', sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.55;
+    }
+
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    .headline {
+      font-family: 'Anybody', sans-serif;
+      font-weight: 800;
+      font-size: clamp(2.2rem, 8vw, 3.4rem);
+      line-height: 1.05;
+      margin: 0 0 12px;
+    }
+
+    .intro { margin: 0 0 40px; }
+
+    .card {
+      border: 2px solid var(--ink);
+      padding: 20px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow);
+      background: var(--paper);
+    }
+
+    .card.tilt { rotate: -1deg; }
+
+    h2 {
+      font-family: 'Anybody', sans-serif;
+      font-weight: 700;
+      font-size: 1.4rem;
+      margin: 0 0 8px;
+    }
+
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+
+    .button-primary {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 14px 20px;
+      color: #fff;
+      background: var(--ink);
+      border: 1px solid var(--ink);
+      box-shadow: 5px 5px 0 -1px var(--ink);
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: bold;
+      font-size: 1rem;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+
+    .button-primary:focus-visible,
+    a:focus-visible {
+      outline: 3px solid var(--ink);
+      outline-offset: 4px;
+    }
+
+    a { color: var(--ink); }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
 <body>
-  <h1>Support</h1>
-  <p>Une question ou un problème ? Écris-moi : test@email.com</p>
+  <main>
+    <h1 class="headline">Support</h1>
+    <p class="intro">Une question, un bug, une idée pour its daily time ? Écris-moi, je réponds dès que possible.</p>
+
+    <section class="card tilt">
+      <h2>Me contacter</h2>
+      <p>Pour toute question ou problème, envoie-moi un email en précisant ton modèle d'iPhone et ta version d'iOS.</p>
+      <a class="button-primary" href="mailto:bonnelhugo.pro@gmail.com">Écrire un email</a>
+    </section>
+
+    <section class="card">
+      <h2>Questions fréquentes</h2>
+      <p><strong>Mes données sont-elles sauvegardées en ligne ?</strong><br>
+      Non. Tout est stocké en local sur ton téléphone. Si tu supprimes l'app, les données sont supprimées avec elle.</p>
+      <p><strong>Faut-il créer un compte ?</strong><br>
+      Non, aucun compte n'est nécessaire.</p>
+    </section>
+  </main>
 </body>
 </html>
